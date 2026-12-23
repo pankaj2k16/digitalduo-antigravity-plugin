@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "digitalduo",
+  "displayName": "Digital Duo",
+  "version": "1.0.0",
+  "description": "AI-native digital twin toolkit for Digital Duo (digitalduo.ai): design living digital twins, build 72-hour predictive diagnostics, run SimPy what-if simulations, and scope 90-day enterprise pilots across manufacturing, smart buildings, and supply chains.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Digital Duo",
+    "url": "https://digitalduo.ai"
+  },
+  "homepage": "https://digitalduo.ai",
+  "suggestedPrompts": [
+    "Design a living digital twin schema and IoT/SCADA ingestion plan for a manufacturing line",
+    "Build a SimPy and Monte Carlo what-if simulation for a supply chain bottleneck",
+    "Scope a 90-day Digital Duo enterprise pilot with KPIs, integrations, and ROI estimates"
+  ]
+}
