@@ -10,6 +10,7 @@
     "url": "https://digitalduo.ai"
   },
   "homepage": "https://digitalduo.ai",
+  "repository": "https://github.com/pankaj2k16/digitalduo-antigravity-plugin",
   "suggestedPrompts": [
     "Design a living digital twin schema and IoT/SCADA ingestion plan for a manufacturing line",
     "Build a SimPy and Monte Carlo what-if simulation for a supply chain bottleneck",

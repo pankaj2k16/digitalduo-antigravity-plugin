@@ -66,3 +66,9 @@ Before submitting to the **Antigravity Marketplace (`antigravity-plugins-partner
 - **Website:** [https://digitalduo.ai](https://digitalduo.ai)
 - **Headquarters:** Bangalore, India (founded 2023)
 - **Mission:** Give every physical asset a digital intelligence layer so operators can predict failure, simulate interventions, and optimize performance before problems occur.
+
+---
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
